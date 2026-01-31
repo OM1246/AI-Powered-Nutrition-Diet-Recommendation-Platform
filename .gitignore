@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.venv
+env/
+backend/data/*.csv
+!backend/data/food.csv
+backend/data/archive/
+backend/data/FINAL FOOD DATASET/
+
+# Node
+node_modules/
+dist/
+.DS_Store
+frontend/.env
+frontend/.env.local
+
+# IDES
+.vscode/
+.idea/
